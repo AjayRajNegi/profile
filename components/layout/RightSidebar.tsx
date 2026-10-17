@@ -70,6 +70,7 @@ export default function RightSidebar() {
               alt="Ajay Raj Negi"
               width={240}
               height={360}
+              loading="eager"
               className="object-cover block lg:hidden"
             />
             <Image
@@ -77,6 +78,7 @@ export default function RightSidebar() {
               alt="Ajay Raj Negi"
               width={200}
               height={360}
+              loading="eager"
               className="object-cover hidden lg:block"
             />
           </motion.div>
