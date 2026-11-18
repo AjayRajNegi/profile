@@ -48,20 +48,6 @@ const workItems: WorkItem[] = [
     ],
   },
   {
-    title: "Seahawk",
-    subTitle: "Following trails of The Great Ganges",
-    desc: "Website and booking enquiries for a river rafting, kayaking and camping company in Rishikesh, built so travellers searching for rafting can find it and book easily.",
-    year: "'26",
-    url: "/works/sea.png",
-    link: "https://www.seahawkadventures.com/",
-    problem:
-      "Many rafting operators in Rishikesh compete for the same searches, and most visitors choose from the first few Google results. A good local business stays invisible if its website can't be found.",
-    solution:
-      "Built with search visibility as the starting point: fast server-rendered pages, a dedicated page for each rafting route (12, 16, 26 and 36 km) with price, rapids, duration and difficulty, plus camping, kayak school and expedition pages. Visitors pick a package, date and group size, reach the team on WhatsApp or phone in one tap, and read real customer reviews before booking.",
-    result:
-      "Now visible in search for Rishikesh rafting, kayaking and camping terms, with four rafting routes listed from ₹599 to ₹2,999 per person.",
-  },
-  {
     title: "Airport Porter Service",
     subTitle: "Airport meet-and-assist across India",
     desc: "A booking platform for an airport meet-and-assist service at 20 Indian airports. Families abroad book and pay online, and a host meets their parents at the airport and helps them through it.",
