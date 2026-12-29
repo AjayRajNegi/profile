@@ -19,7 +19,7 @@ type Specialty = {
 const socialLinks: SocialLink[] = [
   {
     label: "Resume",
-    href: "https://drive.google.com/file/d/1526S9R-vl2FadcIpe_NpBS6kVrIyfQzi/view?usp=drive_link",
+    href: "https://drive.google.com/file/d/1v63nKChgRSxpdtXrpcIyoc4YgVj1nk8H/view?usp=sharing",
     icon: <FileText size={16} />,
   },
   {
