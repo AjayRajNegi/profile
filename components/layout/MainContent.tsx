@@ -48,6 +48,27 @@ const workItems: WorkItem[] = [
       },
     ],
   },
+  {
+    title: "Tramus",
+    subTitle: "API testing that lives in your browser.",
+    desc: "An API testing tool that runs entirely in the browser. Send requests, read the responses and map how they connect on a visual canvas, with nothing to download and no account to create.",
+    year: "'26",
+    url: "/works/tramus.png",
+    link: "https://tramus.vercel.app/",
+    docs: "https://docs-tramus.vercel.app/docs",
+    problem:
+      "Testing an API usually means installing an app and creating an account before the first request. Even then, requests sit in a flat list that doesn't show how one call leads to the next.",
+    solution:
+      "I built two views of the same request. The editor handles auth, headers, params, request bodies and variables that switch with your environment. The canvas turns every request into a step you can link, resend, or fork into a new scenario without losing the original. A browser extension reaches localhost and APIs that block browser requests.",
+    result:
+      "Live and open to use without signing up, with full documentation. Workspaces, environments and canvas history stay in the user's own browser, and nothing is uploaded to a Tramus server.",
+    images: [
+      {
+        src: "/works/tramus-canvas.png",
+        alt: "Tramus canvas showing API requests linked as steps in a flow",
+      },
+    ],
+  },
   // {
   //   title: "Cnipbotics",
   //   subTitle: "CBSE Robotics LMS",

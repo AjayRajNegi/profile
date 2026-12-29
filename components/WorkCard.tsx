@@ -16,6 +16,7 @@ export type WorkItem = {
   year: string;
   url: string;
   link: string;
+  docs?: string;
   problem?: string;
   solution?: string;
   result?: string;
@@ -47,6 +48,7 @@ export default function WorkCard({
   year,
   url,
   link,
+  docs,
   problem,
   solution,
   result,
@@ -113,6 +115,17 @@ export default function WorkCard({
         </div>
 
         <div className="flex shrink-0 items-center gap-3 text-sm font-medium tracking-tight text-muted-foreground">
+          {docs && (
+            <a
+              href={docs}
+              target="_blank"
+              rel="noopener"
+              aria-label={`${title} documentation`}
+              className="transition-colors hover:text-neutral-900 focus-visible:text-neutral-900 focus-visible:outline-none focus-visible:underline focus-visible:underline-offset-4"
+            >
+              Docs
+            </a>
+          )}
           {expandable && (
             <button
               id={buttonId}
