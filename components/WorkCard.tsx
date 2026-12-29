@@ -97,6 +97,7 @@ export default function WorkCard({
         <Image
           src={url}
           alt={title}
+          loading="eager"
           fill
           className="aspect-video object-cover object-top hover:scale-105 transition-transform duration-300"
         />

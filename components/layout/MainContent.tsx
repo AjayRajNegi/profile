@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 import { useState } from "react";
+import { cn } from "@/lib/utils";
 import { TextReveal } from "../motion/text-reveal";
 import MarqueeComponent from "../ui/marqueeComponent";
 import WorkCard, { hasWorkDetails, type WorkItem } from "../WorkCard";
@@ -47,6 +48,34 @@ const workItems: WorkItem[] = [
       },
     ],
   },
+  // {
+  //   title: "Cnipbotics",
+  //   subTitle: "CBSE Robotics LMS",
+  //   desc: "A robotics learning platform for CBSE schools, Classes 7 to 10. Students build real Arduino and Raspberry Pi projects that match chapters in their science textbook, and teachers get lesson plans and training.",
+  //   year: "'26",
+  //   url: "/works/cnip.png",
+  //   link: "https://www.cnipbotics.com",
+  //   problem:
+  //     "Schools wanted robotics that supports what is already taught in class instead of being an add-on, and teachers without a STEM background needed a way to run it with confidence.",
+  //   solution:
+  //     "With a cross-functional team, I built the learning platform: course and lesson pages with adaptive video, course content managed as documents, optimised images and secure course payments. I designed the caching layer that keeps pages loading quickly by avoiding repeated data fetching.",
+  //   result:
+  //     "Serving 1500+ across Uttarakhand with upcoming collaboration with Uttarkhand Govt. Students progress from Arduino basics to Raspberry Pi, IoT and AI projects across Classes 7 to 10.",
+  // },
+  // {
+  //   title: "Seahawk",
+  //   subTitle: "Following trails of The Great Ganges",
+  //   desc: "Website and booking enquiries for a river rafting, kayaking and camping company in Rishikesh, built so travellers searching for rafting can find it and book easily.",
+  //   year: "'26",
+  //   url: "/works/sea.png",
+  //   link: "https://www.seahawkadventures.com/",
+  //   problem:
+  //     "Many rafting operators in Rishikesh compete for the same searches, and most visitors choose from the first few Google results. A good local business stays invisible if its website can't be found.",
+  //   solution:
+  //     "Built with search visibility as the starting point: fast server-rendered pages, a dedicated page for each rafting route (12, 16, 26 and 36 km) with price, rapids, duration and difficulty, plus camping, kayak school and expedition pages. Visitors pick a package, date and group size, reach the team on WhatsApp or phone in one tap, and read real customer reviews before booking.",
+  //   result:
+  //     "Now visible in search for Rishikesh rafting, kayaking and camping terms, with four rafting routes listed from ₹599 to ₹2,999 per person.",
+  // },
   {
     title: "Airport Porter Service",
     subTitle: "Airport meet-and-assist across India",
@@ -85,7 +114,12 @@ const workItems: WorkItem[] = [
   },
 ];
 
-export default function MainContent() {
+type MainContentProps = {
+  /** Set to false when a parent element handles the scrolling. */
+  scrollable?: boolean;
+};
+
+export default function MainContent({ scrollable = true }: MainContentProps) {
   const firstText =
     "An expert in building end-to-end web/app products which lasts way longer than your claude session.";
 
@@ -97,14 +131,25 @@ export default function MainContent() {
   );
 
   return (
-    <main className="h-full flex-1 overflow-y-auto border-r border-neutral-200 scrollbar-none [&::-webkit-scrollbar]:hidden lg:pt-20">
+    <main
+      className={cn(
+        "flex-1 border-r border-neutral-200 lg:pt-20",
+        scrollable
+          ? "h-full overflow-y-auto scrollbar-none [&::-webkit-scrollbar]:hidden"
+          : "h-fit min-w-0",
+      )}
+    >
       <div className="pt-0">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="sticky top-0 z-0 px-2 lg:px-4 pt-20"
+          className={cn(
+            "sticky z-0 px-2 lg:px-4 pt-20",
+            // Inside its own scroller, main's top padding already offsets this.
+            scrollable ? "top-0" : "top-0 lg:top-20",
+          )}
         >
           <div className="gap-16">
             <div className="min-w-full">

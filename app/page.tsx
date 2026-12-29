@@ -15,9 +15,9 @@ export default function PortfolioPage() {
       className={`${inter.className} flex h-screen w-full flex-col lg:overflow-hidden bg-white text-neutral-900`}
     >
       <TopBar />
-      <div className="overflow-hidden hidden lg:flex-1 lg:flex">
+      <div className="hidden min-h-0 overflow-x-hidden overflow-y-auto scrollbar-none [&::-webkit-scrollbar]:hidden lg:flex lg:flex-1">
         <LeftSidebar />
-        <MainContent />
+        <MainContent scrollable={false} />
         <RightSidebar />
       </div>
       <div className="flex flex-col lg:hidden">

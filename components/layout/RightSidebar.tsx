@@ -19,7 +19,7 @@ const contactLinks: ContactLink[] = [
 
 export default function RightSidebar() {
   return (
-    <aside className="flex h-fit lg:h-full w-full lg:w-[27%] lg:shrink-0 flex-col justify-between overflow-hidden p-4 py-0 pt-20 lg:pt-40">
+    <aside className="flex h-fit lg:sticky lg:top-0 lg:h-full w-full lg:w-[27%] lg:shrink-0 flex-col justify-between overflow-hidden p-4 py-0 pt-20 lg:pt-40">
       <div className="flex flex-row items-start justify-between">
         <span className="flex w-fit items-center gap-2 text-sm font-medium tracking-tight">
           <motion.div
@@ -70,6 +70,7 @@ export default function RightSidebar() {
               alt="Ajay Raj Negi"
               width={240}
               height={360}
+              loading="eager"
               className="object-cover block lg:hidden"
             />
             <Image
@@ -77,6 +78,7 @@ export default function RightSidebar() {
               alt="Ajay Raj Negi"
               width={200}
               height={360}
+              loading="eager"
               className="object-cover hidden lg:block"
             />
           </motion.div>
